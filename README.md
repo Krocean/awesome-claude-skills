@@ -110,6 +110,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 - [docx](https://github.com/anthropics/skills/tree/main/skills/docx) - Create, edit, analyze Word docs with tracked changes, comments, formatting.
 - [pdf](https://github.com/anthropics/skills/tree/main/skills/pdf) - Extract text, tables, metadata, merge & annotate PDFs.
+- [ppt-html](https://github.com/Krocean/PPHTML-BD) - Builds PowerPoint decks whose slides are live web pages (scrolling, animation, canvas/WebGL, forms) running inside the slide show, and converts .pptx to a single HTML file. *By [@Krocean](https://github.com/Krocean)*
 - [pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) - Read, generate, and adjust slides, layouts, templates.
 - [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
 - [Markdown to EPUB Converter](https://github.com/smerchek/claude-epub-skill) - Converts markdown documents and chat summaries into professional EPUB ebook files. *By [@smerchek](https://github.com/smerchek)*
